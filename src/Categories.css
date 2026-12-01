@@ -1,0 +1,74 @@
+.CategoriesObj{
+    margin:0 80px;
+    margin-top:50px;
+    color:tomato;
+}
+
+.explore{
+    margin-bottom:0px;
+    font-family:arial;
+    font-size:13px;
+}
+
+.ListObj{
+    display:flex;
+    flex-direction:row;
+    justify-content:space-between;
+    color:black;
+    margin-top:0px;
+}
+
+.subtitle{
+    font-family:arial;
+}
+
+.FoodCard{
+    display:flex;
+    flex-direction:row;
+    justify-content:space-around;
+    margin:0px 50px;
+    padding:10px 0;
+}
+
+.FoodCard .food-card{
+    height:100px;
+    width:250px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    border-radius:10px;
+    background-color:#FBEBDA;
+}
+
+.ImgStyle{
+    height:50px;
+    width:50px;
+    border-radius:50%;
+    object-fit:cover;       
+}
+
+.FoodText{
+    font-weight:bold;
+    margin:5px 0 0 0;      
+}
+
+.food-card {
+  height: 100px;
+  width: 100px;
+  
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  background-color: white;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.food-card:hover {
+  transform: translateY(-6px); 
+  border-color: tomato; 
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}

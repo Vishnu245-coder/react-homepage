@@ -1,0 +1,59 @@
+.BannerObj{
+    display:flex;
+    flex-direction:row;
+    justify-content:space-around;
+    padding:20px;
+    background-color:#F7D6D0;
+    margin-top:20px;
+}
+
+.BannerContent{
+    margin-top:30px;
+    width:400px;
+}
+
+.food-img{
+    height:300px;
+    width:400px;
+    margin-top:30px;
+    border-radius:10px;
+}
+
+.SearchObj{
+    width:350px;
+    padding:10px;
+    display:flex;
+    flex-direction:row;
+    justify-content:space-between;
+    background-color:white;
+    border-radius:10px;
+}
+
+.searchButton{
+    padding:5px;
+    font-weight:bold;
+    background-color:tomato;
+    color:White;
+    border:none;
+    border-radius:6px;
+}
+
+.tagline{
+    font-family:arial;
+    color:tomato;
+}
+
+.title{
+    font-size:50px;
+    margin-top:0px;
+}
+
+.description{
+    font-family:arial;
+    margin-top:0px;
+}
+
+.searchInput{
+    border:none;
+    width:200px;
+}

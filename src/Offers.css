@@ -1,0 +1,40 @@
+.MainOffers{
+    background-color:#1F150C;
+    color:white;
+    margin: 0 100px;
+    margin-top:50px;
+    display:flex;
+    flex-direction:row;
+    justify-content:space-between;
+    border-radius:10px;
+}
+
+.OffersDiv{
+    width:350px;
+    margin-left:30px;
+}
+
+.offerTag{
+    color:tomato;
+}
+
+.CouponObj{
+    border:2px solid;
+    padding: 5px;
+    width:150px;
+    background-color:tomato;
+    border:none;
+    border-radius:6px;
+    text-align:center;
+}
+
+.OfferObj{
+    margin-top:50px;
+    margin-right:30px;
+    border-radius:50px;
+    padding:20px;
+    background-color:tomato;
+    border-radius:140px;
+    height:100px;
+    width:70px;
+}
