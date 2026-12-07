@@ -17,7 +17,6 @@ function Banner(){
             </div>
             <img className="food-img food-card1" src="https://i.pinimg.com/736x/af/10/2a/af102ad48189cf7d177acc76957bb698.jpg" alt="Pizza"></img>
         </div>
-        
         </>
     )
 }
